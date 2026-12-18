@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261218-214222-7E9B-AlvirAnnihilatorClassCommonGcd",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "8f79827fb85968b9b51f7b5ae26530905e0b9536616fe2589a6370799feb7bce",
+      "source": {
+        "revision": "c0965033fcdf2c3b139fa12261ef59c4a594d90c",
+        "path": "README.md",
+        "sha256": "b5d5212ce0467f62c61413e0bbf98a909800c3578f7badee0134e68651edce5b",
+        "authors": [
+          "Rachael Alvir"
+        ],
+        "locator": "arXiv version 1, Section 4, Conjecture 12, page 7. Theorem 5 and Theorem 6 on pages 3–4 set the convention for annihilator classes.",
+        "prior_credit": "Rachael Alvir posed Conjecture 12 in the 2015 preprint."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $D$ be a unique factorization domain, $I$ an ideal of $D$, and $\\Lambda$ an arbitrary index set. Suppose that\n$$\nI=\\bigcup_{\\alpha\\in\\Lambda}\\langle n_\\alpha\\rangle,\\qquad n_\\alpha\\in D,\n$$\nis an irredundant union of principal ideals. Let $\\phi:D\\to D/I$ be the canonical quotient homomorphism. For elements $r,s$ of $D/I$, define $[r]=[s]$ if and only if $\\operatorname{ann}(r)=\\operatorname{ann}(s)$, where $\\operatorname{ann}(r)=\\{t\\in D/I:rt=0\\}$.\n\nAlvir's conjecture asserts that, for every $a\\in D$ and every greatest common divisor $g$ of $a$ and all the $n_\\alpha$ together,\n$$\n[\\phi(a)]=[\\phi(g)].\n$$\nEquivalently, for every $t\\in D$,\n$$\nat\\in I\\iff gt\\in I.\n$$",
+          "title": "Alvir’s Conjecture 12 on annihilator classes and greatest common divisors in quotient rings",
+          "value": "The conjecture proposes extending the principal-ideal annihilator formula of Theorem 5 to arbitrary ideals of unique factorization domains. Formalization specifies the principal-ideal union, the common greatest common divisor of an arbitrary family, and the equality of annihilators in the quotient."
+        },
+        "zh": {
+          "statement": "设 $D$ 为唯一分解整环，$I$ 为 $D$ 的理想，$\\Lambda$ 为任意指标集。假设\n$$\nI=\\bigcup_{\\alpha\\in\\Lambda}\\langle n_\\alpha\\rangle,\\qquad n_\\alpha\\in D,\n$$\n是主理想的极小并表示，即删去任意一项都会改变这个并集。设 $\\phi:D\\to D/I$ 为自然商同态。对 $D/I$ 中的元素 $r,s$，定义 $[r]=[s]$ 当且仅当 $\\operatorname{ann}(r)=\\operatorname{ann}(s)$，其中 $\\operatorname{ann}(r)=\\{t\\in D/I:rt=0\\}$。\n\nAlvir 猜想断言，对任意 $a\\in D$，以及 $a$ 与所有 $n_\\alpha$ 的任意一个共同的最大公因子 $g$，有\n$$\n[\\phi(a)]=[\\phi(g)].\n$$\n等价地，对任意 $t\\in D$，有\n$$\nat\\in I\\iff gt\\in I.\n$$",
+          "title": "Alvir 猜想 12 关于商环中零化子等价类与最大公因子的关系",
+          "value": "该猜想试图把定理 5 中主理想的零化子公式推广到唯一分解整环的任意理想。形式化明确主理想并集、任意族元素的共同最大公因子以及商环中的零化子相等关系。"
+        }
+      }
+    }
+  }
 }
