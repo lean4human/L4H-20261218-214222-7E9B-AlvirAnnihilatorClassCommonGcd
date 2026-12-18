@@ -60,7 +60,7 @@ theorem Alvir.unit_of_dvd_X_two {d : ℤ[X]} (hdx : d ∣ X) (hd2 : d ∣ C 2) :
   · have hx2 : (X : ℤ[X]) ∣ C 2 := h.dvd.trans hd2
     simp [Polynomial.X_dvd_iff] at hx2
 
-theorem wishpool_disproof : ¬ wishpool_target_prop.{u,v} := by
+theorem Alvir.disproof : ¬ wishpool_target_prop.{u,v} := by
   intro h
   let P := ULift.{u} ℤ[X]
   let E : P ≃+* ℤ[X] := ULift.ringEquiv
@@ -97,3 +97,5 @@ theorem wishpool_disproof : ¬ wishpool_target_prop.{u,v} := by
   have hout := hann.mp hin
   change E (1 * X₀) ∈ Alvir.dualIdeal at hout
   exact Alvir.X_not_mem_dualIdeal (by simpa [X₀] using hout)
+
+theorem wishpool_disproof : ¬ wishpool_target_prop := Alvir.disproof
