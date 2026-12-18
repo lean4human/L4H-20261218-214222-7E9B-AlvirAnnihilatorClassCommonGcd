@@ -15,9 +15,9 @@
       "state": "preparing",
       "target_digest": "8f79827fb85968b9b51f7b5ae26530905e0b9536616fe2589a6370799feb7bce",
       "source": {
-        "revision": "c0965033fcdf2c3b139fa12261ef59c4a594d90c",
+        "revision": "47e17eb0918ca0afcfdd0fa57c27e2cdf9bcb204",
         "path": "README.md",
-        "sha256": "b5d5212ce0467f62c61413e0bbf98a909800c3578f7badee0134e68651edce5b",
+        "sha256": "cbc51b61c1987e35cf88f4a7708ed1e5217308bc0d5c57135942fc4e926ae8c0",
         "authors": [
           "Rachael Alvir"
         ],
